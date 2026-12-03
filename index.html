@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pink Bloom Wedding</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+    <!-- BACKGROUND VIDEO -->
+    <div class="background-video">
+        <video autoplay muted loop playsinline>
+            <source src="assets/videos/background.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- ANIMASI BUNGA -->
+    <div id="flowerContainer"></div>
+
+    <!-- COVER UNDANGAN -->
+    <section id="cover" class="cover-section">
+
+        <div class="cover-content">
+
+            <p class="cover-label">
+                THE WEDDING OF
+            </p>
+
+            <img src="assets/images/cover.jpeg" alt="Foto pasangan" class="cover-photo">
+
+            <h1>Amelia & Rafael</h1>
+
+            <p class="cover-date">
+                Save The Date
+            </p>
+
+            <button id="openInvitation">
+                Buka Undangan
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ISI UNDANGAN -->
+    <main id="mainInvitation" class="main-invitation hidden">
+
+        <!-- WEDDING OPENING -->
+        <section class="opening-section">
+
+            <p class="opening-label">
+                THE WEDDING OF
+            </p>
+
+            <h1 class="opening-title">
+                Amelia & Rafael
+            </h1>
+
+            <p class="opening-text">
+                Dengan penuh kebahagiaan,
+                kami mengundang Anda untuk
+                hadir di hari istimewa kami.
+            </p>
+
+            <p class="opening-date">
+                20 DESEMBER 2027
+            </p>
+
+        </section>
+        <!-- PROFIL MEMPELAI WANITA -->
+        <section class="couple-section">
+
+            <p class="couple-label">THE BRIDE</p>
+
+            <img src="assets/images/bride.jpeg" alt="Foto mempelai wanita" class="couple-photo">
+
+            <h2>Amelia Putri</h2>
+
+            <p>
+                Putri pertama dari
+                Bapak Michael & Ibu Milea
+            </p>
+
+        </section>
+
+
+        <!-- PROFIL MEMPELAI PRIA -->
+        <section class="couple-section">
+
+            <p class="couple-label">THE GROOM</p>
+
+            <img src="assets/images/groom.jpeg" alt="Foto mempelai pria" class="couple-photo">
+
+            <h2>Rafael Pratama</h2>
+
+            <p>
+                Putra pertama dari
+                Bapak Nurohman & Ibu Siti Aisyah
+            </p>
+
+        </section>
+
+        <!-- WEDDING EVENT -->
+        <section class="event-section">
+
+            <p class="event-label">SAVE THE DATE</p>
+
+            <h2>Wedding Event</h2>
+
+            <!-- AKAD NIKAH -->
+            <div class="event-card">
+
+                <h3>Akad Nikah</h3>
+
+                <p>20 Desember 2027</p>
+
+                <p>08.00 WIB - Selesai</p>
+
+                <p>Gedung Serbaguna Albasyariah</p>
+
+            </div>
+
+            <!-- RESEPSI -->
+            <div class="event-card">
+
+                <h3>Resepsi</h3>
+
+                <p>20 Desember 2027</p>
+
+                <p>11.00 - 14.00 WIB</p>
+
+                <p>Gedung Serbaguna Albasyariah</p>
+
+            </div>
+
+            <!-- GALERI FOTO -->
+            <section class="gallery-section">
+
+                <p class="gallery-label">OUR MEMORIES</p>
+
+                <h2>Wedding Gallery</h2>
+
+                <!-- FOTO 1 -->
+                <div class="gallery-item">
+                    <img src="assets/images/galeri1.jpeg" alt="Foto kenangan 1">
+                    <p>Beautiful Memories</p>
+                </div>
+
+                <!-- FOTO 2 -->
+                <div class="gallery-item">
+                    <img src="assets/images/galeri2.jpeg" alt="Foto kenangan 2">
+                    <p>Sweet Moments</p>
+                </div>
+
+                <!-- FOTO 3 -->
+                <div class="gallery-item">
+                    <img src="assets/images/galeri3.jpeg" alt="Foto kenangan 3">
+                    <p>Our Happiness</p>
+                </div>
+
+                <!-- FOTO 4 -->
+                <div class="gallery-item">
+                    <img src="assets/images/galeri4.jpeg" alt="Foto kenangan 4">
+                    <p>Forever Together</p>
+                </div>
+
+            </section>
+
+        </section>
+
+        <!-- GALERI FOTO -->
+        <section class="gallery-section">
+
+            <p class="gallery-label">OUR MEMORIES</p>
+
+            <h2>Wedding Gallery</h2>
+
+            <!-- FOTO 1 -->
+            <div class="gallery-item">
+                <img src="assets/images/galeri1.jpeg" alt="Foto kenangan 1">
+                <p>Beautiful Memories</p>
+            </div>
+
+            <!-- FOTO 2 -->
+            <div class="gallery-item">
+                <img src="assets/images/galeri2.jpeg" alt="Foto kenangan 2">
+                <p>Sweet Moments</p>
+            </div>
+
+            <!-- FOTO 3 -->
+            <div class="gallery-item">
+                <img src="assets/images/galeri3.jpeg" alt="Foto kenangan 3">
+                <p>Our Happiness</p>
+            </div>
+
+            <!-- FOTO 4 -->
+            <div class="gallery-item">
+                <img src="assets/images/galeri4.jpeg" alt="Foto kenangan 4">
+                <p>Forever Together</p>
+            </div>
+
+        </section>
+
+        <!-- VIDEO GALLERY -->
+        <section class="video-section">
+
+            <p class="video-label">OUR SPECIAL MOMENTS</p>
+
+            <h2>Wedding Film</h2>
+
+            <!-- VIDEO 1 -->
+            <div class="video-item">
+
+                <video controls playsinline>
+                    <source src="assets/videos/video1.mp4" type="video/mp4">
+                </video>
+
+                <p>Our Beautiful Story</p>
+
+            </div>
+
+            <!-- VIDEO 2 -->
+            <div class="video-item">
+
+                <video controls playsinline>
+                    <source src="assets/videos/video2.mp4" type="video/mp4">
+                </video>
+
+                <p>Unforgettable Moments</p>
+
+            </div>
+
+        </section>
+
+        <!-- LOVE STORY -->
+        <section class="story-section">
+
+            <p class="story-label">OUR JOURNEY</p>
+
+            <h2>Love Story</h2>
+
+            <!-- CERITA 1 -->
+            <div class="story-card">
+
+                <span>2019</span>
+
+                <h3>First Meet</h3>
+
+                <p>
+                    Awal pertemuan sederhana yang menjadi
+                    awal dari sebuah cerita indah.
+                </p>
+
+            </div>
+
+            <!-- CERITA 2 -->
+            <div class="story-card">
+
+                <span>2022</span>
+
+                <h3>Our Promise</h3>
+
+                <p>
+                    Kami memutuskan untuk melangkah bersama
+                    dan membangun masa depan.
+                </p>
+
+            </div>
+
+            <!-- CERITA 3 -->
+            <div class="story-card">
+
+                <span>2026</span>
+
+                <h3>Forever Together</h3>
+
+                <p>
+                    Kini kami siap mengikat janji suci
+                    dalam sebuah pernikahan.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- WEDDING COUNTDOWN -->
+        <section class="countdown-section">
+
+            <p class="countdown-label">COUNTING THE DAYS</p>
+
+            <h2>Save Our Date</h2>
+
+            <p class="countdown-date">
+                20 Desember 2027
+            </p>
+
+            <div class="countdown-container">
+
+                <div class="countdown-box">
+                    <span id="days">00</span>
+                    <p>Hari</p>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="hours">00</span>
+                    <p>Jam</p>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="minutes">00</span>
+                    <p>Menit</p>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="seconds">00</span>
+                    <p>Detik</p>
+                </div>
+
+            </div>
+
+            <p class="countdown-message" id="countdownMessage">
+                Menuju hari bahagia kami
+            </p>
+
+        </section>
+
+        <!-- WEDDING LOCATION -->
+        <section class="location-section">
+
+            <p class="location-label">COME AND CELEBRATE</p>
+
+            <h2>Our Location</h2>
+
+            <div class="location-card">
+
+                <h3>Gedung Serbaguna A</h3>
+
+                <p>
+                    Jl. Pabuaran, Rw. Panjang, Kecamatan Bojonggede, Kabupaten Bogor, Jawa Barat 16920
+                </p>
+
+                <!-- GOOGLE MAPS -->
+                <div class="map-container">
+
+                    <iframe src="assets/images/lokasi.jpg" width="100%" height="300"
+                        style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+
+                </div>
+
+                <a href="https://www.google.com/maps/place/GEDUNG+SERBAGUNA+ALBASYARIAH/@-6.4617603,106.803704,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69e9e2faf1bcc1:0xcac3ef039dfef379!8m2!3d-6.4617603!4d106.803704!16s%2Fg%2F11cmyt3mzl?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank"
+                    class="map-button">
+
+                    Buka Google Maps
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- DIGITAL ENVELOPE -->
+        <section class="gift-section">
+
+            <p class="gift-label">WEDDING GIFT</p>
+
+            <h2>Send Your Love</h2>
+
+            <p class="gift-description">
+                Doa dan kehadiran Anda merupakan
+                hadiah terindah bagi kami.
+                Namun, jika ingin memberikan tanda kasih,
+                dapat melalui informasi berikut.
+            </p>
+
+            <!-- KARTU REKENING -->
+            <div class="gift-card">
+
+                <div class="gift-icon">💌</div>
+
+                <h3>Wedding Gift</h3>
+
+                <p>Bank BCA</p>
+
+                <h4 id="accountNumber">
+                    1234567890
+                </h4>
+
+                <p>Atas Nama: Amelia Putri</p>
+
+                <button id="copyAccount">
+                    Salin Nomor Rekening
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- RSVP SECTION -->
+        <section class="rsvp-section">
+
+            <p class="rsvp-label">KINDLY RSVP</p>
+
+            <h2>Konfirmasi Kehadiran</h2>
+
+            <p class="rsvp-description">
+                Merupakan suatu kehormatan bagi kami
+                apabila Anda berkenan hadir.
+                Mohon konfirmasi kehadiran Anda.
+            </p>
+
+            <div class="rsvp-card">
+
+                <form id="rsvpForm">
+
+                    <label for="guestName">Nama Lengkap</label>
+
+                    <input type="text" id="guestName" placeholder="Masukkan nama Anda" required>
+
+                    <label for="attendance">Konfirmasi Kehadiran</label>
+
+                    <select id="attendance" required>
+
+                        <option value="">Pilih Kehadiran</option>
+                        <option value="Hadir">Hadir</option>
+                        <option value="Tidak Hadir">Tidak Hadir</option>
+
+                    </select>
+
+                    <label for="guestCount">Jumlah Tamu</label>
+
+                    <select id="guestCount">
+
+                        <option value="1">1 Orang</option>
+                        <option value="2">2 Orang</option>
+                        <option value="3">3 Orang</option>
+
+                    </select>
+
+                    <button type="submit">
+                        Kirim Konfirmasi
+                    </button>
+
+                </form>
+
+                <p id="rsvpMessage"></p>
+
+            </div>
+
+        </section>
+
+        <!-- WEDDING WISHES -->
+        <section class="wishes-section">
+
+            <p class="wishes-label">SEND YOUR LOVE</p>
+
+            <h2>Wedding Wishes</h2>
+
+            <p class="wishes-description">
+                Tuliskan doa dan ucapan terbaik
+                untuk perjalanan baru kami.
+            </p>
+
+            <div class="wishes-card">
+
+                <form id="wishesForm">
+
+                    <label for="wishName">
+                        Nama Anda
+                    </label>
+
+                    <input type="text" id="wishName" placeholder="Masukkan nama" required>
+
+                    <label for="wishText">
+                        Ucapan dan Doa
+                    </label>
+
+                    <textarea id="wishText" placeholder="Tuliskan ucapan dan doa Anda..." rows="5" required></textarea>
+
+                    <button type="submit">
+                        Kirim Ucapan
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- TEMPAT UCAPAN -->
+            <div id="wishesList"></div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer-section">
+
+            <p class="footer-thanks">
+                Terima Kasih
+            </p>
+
+            <h2>Amelia & Rafael</h2>
+
+            <p class="footer-date">
+                20 Desember 2027
+            </p>
+
+            <p class="footer-message">
+                Merupakan suatu kehormatan dan
+                kebahagiaan bagi kami apabila
+                Anda berkenan hadir.
+            </p>
+
+            <p class="footer-closing">
+                X School Invitation
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- AUDIO -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/audio/musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- TOMBOL MUSIK -->
+    <button id="musicButton" class="music-button hidden">
+        ♫ Musik ON
+    </button>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

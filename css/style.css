@@ -1,0 +1,1311 @@
+/* =================================
+   PINK BLOOM WEDDING
+   CSS STYLE
+================================= */
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+/* =================================
+   1. WARNA UTAMA
+================================= */
+
+:root {
+    --pink: #e8a6b8;
+    --dusty-pink: #c77f98;
+    --rose-gold: #bd8b78;
+    --cream: #fff5f3;
+    --white: #ffffff;
+    --dark-pink: #713c50;
+}
+
+
+/* =================================
+   2. RESET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--dark-pink);
+    overflow-x: hidden;
+}
+
+
+/* =================================
+   3. BACKGROUND VIDEO
+================================= */
+
+.background-video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.background-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.background-video::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(80, 30, 50, 0.35);
+}
+
+
+/* =================================
+   4. FLOWER CONTAINER
+================================= */
+
+#flowerContainer {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+
+/* =================================
+   5. COVER SECTION
+================================= */
+
+.cover-section {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.cover-content {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px 25px;
+    background: rgba(255, 245, 243, 0.88);
+    border: 2px solid var(--rose-gold);
+    border-radius: 250px 250px 30px 30px;
+    box-shadow: 0 15px 45px rgba(50, 20, 30, 0.25);
+    animation: coverMuncul 1.5s ease;
+}
+
+
+/* =================================
+   6. JUDUL COVER
+================================= */
+
+.cover-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+    margin-bottom: 20px;
+}
+
+.cover-content h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(38px, 7vw, 65px);
+    color: var(--dark-pink);
+    margin-top: 20px;
+    font-weight: normal;
+}
+
+.cover-date {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: var(--dusty-pink);
+    margin: 15px 0 25px;
+}
+
+
+/* =================================
+   7. FOTO COVER
+================================= */
+
+.cover-photo {
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    height: 530px;
+    object-fit: cover;
+    margin: 0 auto;
+    border: 6px solid var(--white);
+    outline: 2px solid var(--rose-gold);
+    border-radius: 220px 220px 25px 25px;
+    box-shadow: 0 10px 30px rgba(80, 30, 50, 0.2);
+}
+
+
+/* =================================
+   8. TOMBOL BUKA UNDANGAN
+================================= */
+
+#openInvitation {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: var(--dusty-pink);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#openInvitation:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   9. ANIMASI COVER
+================================= */
+
+@keyframes coverMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =================================
+   10. RESPONSIVE HP
+================================= */
+
+@media (max-width: 600px) {
+
+    .cover-content {
+        padding: 25px 18px;
+        border-radius: 180px 180px 25px 25px;
+    }
+
+    .cover-photo {
+        height: 420px;
+    }
+
+    .cover-label {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+}
+
+/* =================================
+   ANIMASI BUNGA SOFT
+================================= */
+
+.flower {
+    position: absolute;
+    top: -50px;
+    opacity: 0;
+    pointer-events: none;
+    animation: bungaJatuh linear forwards;
+    filter: blur(0.5px);
+}
+
+@keyframes bungaJatuh {
+    0% {
+        transform: translateY(-10vh) translateX(0)
+                   rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.55;
+    }
+
+    50% {
+        transform: translateY(50vh) translateX(25px)
+                   rotate(120deg);
+        opacity: 0.45;
+    }
+
+    85% {
+        opacity: 0.35;
+    }
+
+    100% {
+        transform: translateY(110vh) translateX(-20px)
+                   rotate(250deg);
+        opacity: 0;
+    }
+}
+
+/* =================================
+   13. WEDDING OPENING
+================================= */
+
+.opening-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255, 245, 243, 0.88);
+}
+
+.opening-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+    margin-bottom: 25px;
+}
+
+.opening-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(50px, 8vw, 85px);
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin-bottom: 25px;
+}
+
+.opening-text {
+    max-width: 500px;
+    font-size: 15px;
+    line-height: 2;
+    color: var(--dark-pink);
+}
+
+.opening-date {
+    margin-top: 35px;
+    padding: 12px 30px;
+    border-top: 1px solid var(--rose-gold);
+    border-bottom: 1px solid var(--rose-gold);
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: var(--dusty-pink);
+}
+
+/* =================================
+   14. PROFIL MEMPELAI
+================================= */
+
+.couple-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255, 245, 243, 0.90);
+}
+
+.couple-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+    margin-bottom: 25px;
+}
+
+.couple-photo {
+    width: 280px;
+    height: 380px;
+    object-fit: cover;
+    padding: 8px;
+    border: 2px solid var(--rose-gold);
+    border-radius: 180px 180px 20px 20px;
+    box-shadow: 0 12px 30px rgba(80, 30, 50, 0.2);
+    animation: fotoMuncul 1.5s ease;
+}
+
+.couple-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin-top: 25px;
+}
+
+.couple-section p:last-child {
+    max-width: 350px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--dark-pink);
+    margin-top: 10px;
+}
+
+@keyframes fotoMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* RESPONSIVE FOTO MEMPELAI */
+
+@media (max-width: 600px) {
+
+    .couple-photo {
+        width: 240px;
+        height: 330px;
+    }
+
+    .couple-section h2 {
+        font-size: 42px;
+    }
+
+}
+
+/* =================================
+   15. WEDDING EVENT
+================================= */
+
+.event-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.event-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.event-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 30px;
+}
+
+.event-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px 20px;
+    margin: 12px 0;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--rose-gold);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(80, 30, 50, 0.12);
+    animation: kartuMuncul 1.2s ease;
+}
+
+.event-card h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    font-weight: normal;
+    color: var(--dusty-pink);
+    margin-bottom: 15px;
+}
+
+.event-card p {
+    font-size: 13px;
+    line-height: 2;
+    color: var(--dark-pink);
+}
+
+@keyframes kartuMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================================
+   16. GALLERY SECTION
+================================= */
+
+.gallery-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.gallery-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.gallery-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 35px;
+}
+
+.gallery-item {
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 55px;
+    animation: galeriMuncul 1.5s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    padding: 8px;
+    background: var(--white);
+    border: 2px solid var(--rose-gold);
+    border-radius: 220px 220px 20px 20px;
+    box-shadow: 0 12px 30px rgba(80, 30, 50, 0.2);
+}
+
+.gallery-item p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: var(--dusty-pink);
+    margin-top: 15px;
+}
+
+@keyframes galeriMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* RESPONSIVE GALERI */
+
+@media (max-width: 600px) {
+
+    .gallery-item {
+        max-width: 320px;
+    }
+
+    .gallery-item img {
+        height: 420px;
+    }
+
+}
+
+/* =================================
+   17. VIDEO GALLERY
+================================= */
+
+.video-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.video-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.video-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 35px;
+}
+
+.video-item {
+    width: 100%;
+    max-width: 650px;
+    margin-bottom: 55px;
+    padding: 12px;
+    background: var(--white);
+    border: 2px solid var(--rose-gold);
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(80, 30, 50, 0.2);
+    animation: videoMuncul 1.5s ease;
+}
+
+.video-item video {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.video-item p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: var(--dusty-pink);
+    margin-top: 15px;
+}
+
+@keyframes videoMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* RESPONSIVE VIDEO */
+
+@media (max-width: 600px) {
+
+    .video-item {
+        max-width: 100%;
+    }
+
+    .video-item video {
+        max-height: 300px;
+    }
+
+}
+
+/* =================================
+   18. LOVE STORY
+================================= */
+
+.story-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.story-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.story-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 35px;
+}
+
+.story-card {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    padding: 28px 25px;
+    margin-bottom: 25px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--rose-gold);
+    border-left: 5px solid var(--dusty-pink);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(80, 30, 50, 0.12);
+    animation: storyMuncul 1.2s ease;
+}
+
+.story-card span {
+    display: inline-block;
+    padding: 6px 20px;
+    background: var(--pink);
+    color: var(--white);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.story-card h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    font-weight: normal;
+    color: var(--dusty-pink);
+    margin: 12px 0;
+}
+
+.story-card p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--dark-pink);
+}
+
+@keyframes storyMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================================
+   19. WEDDING COUNTDOWN
+================================= */
+
+.countdown-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.countdown-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.countdown-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0;
+}
+
+.countdown-date {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: var(--dusty-pink);
+    margin-bottom: 35px;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.countdown-box {
+    width: 105px;
+    padding: 22px 10px;
+    background: var(--dusty-pink);
+    border: 2px solid var(--rose-gold);
+    border-radius: 15px;
+    color: var(--white);
+    box-shadow: 0 8px 20px rgba(80, 30, 50, 0.15);
+}
+
+.countdown-box span {
+    display: block;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.countdown-box p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.countdown-message {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: var(--dusty-pink);
+    margin-top: 35px;
+}
+
+
+/* RESPONSIVE COUNTDOWN */
+
+@media (max-width: 480px) {
+
+    .countdown-container {
+        gap: 8px;
+    }
+
+    .countdown-box {
+        width: 75px;
+        padding: 18px 5px;
+    }
+
+    .countdown-box span {
+        font-size: 25px;
+    }
+
+}
+
+/* =================================
+   20. WEDDING LOCATION
+================================= */
+
+.location-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.location-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.location-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 30px;
+}
+
+.location-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 25px;
+    background: var(--white);
+    border: 2px solid var(--rose-gold);
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(80, 30, 50, 0.15);
+}
+
+.location-card h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    font-weight: normal;
+    color: var(--dusty-pink);
+    margin-bottom: 10px;
+}
+
+.location-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--dark-pink);
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    overflow: hidden;
+    border: 2px solid var(--rose-gold);
+    border-radius: 15px;
+}
+
+.map-container iframe {
+    display: block;
+}
+
+.map-button {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 13px 30px;
+    background: var(--dusty-pink);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.map-button:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+
+/* RESPONSIVE LOCATION */
+
+@media (max-width: 600px) {
+
+    .location-card {
+        padding: 15px;
+    }
+
+    .map-container iframe {
+        height: 250px;
+    }
+
+}
+
+/* =================================
+   21. DIGITAL ENVELOPE
+================================= */
+
+.gift-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.gift-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.gift-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 20px;
+}
+
+.gift-description {
+    max-width: 480px;
+    font-size: 13px;
+    line-height: 2;
+    color: var(--dark-pink);
+    margin-bottom: 30px;
+}
+
+.gift-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 25px;
+    background: var(--white);
+    border: 2px solid var(--rose-gold);
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(80, 30, 50, 0.15);
+}
+
+.gift-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.gift-card h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    font-weight: normal;
+    color: var(--dusty-pink);
+    margin-bottom: 15px;
+}
+
+.gift-card p {
+    font-size: 13px;
+    color: var(--dark-pink);
+    margin: 10px 0;
+}
+
+.gift-card h4 {
+    font-size: 24px;
+    letter-spacing: 2px;
+    color: var(--dark-pink);
+    margin: 18px 0;
+}
+
+#copyAccount {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: var(--dusty-pink);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#copyAccount:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+/* =================================
+   22. RSVP SECTION
+================================= */
+
+.rsvp-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.rsvp-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.rsvp-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 20px;
+}
+
+.rsvp-description {
+    max-width: 480px;
+    font-size: 13px;
+    line-height: 2;
+    color: var(--dark-pink);
+    margin-bottom: 30px;
+}
+
+.rsvp-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px 25px;
+    background: var(--white);
+    border: 2px solid var(--rose-gold);
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(80, 30, 50, 0.15);
+}
+
+#rsvpForm {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+#rsvpForm label {
+    font-size: 13px;
+    color: var(--dark-pink);
+    margin: 12px 0 8px;
+}
+
+#rsvpForm input,
+#rsvpForm select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--rose-gold);
+    border-radius: 10px;
+    outline: none;
+    background: #fffafa;
+    color: var(--dark-pink);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+}
+
+#rsvpForm input:focus,
+#rsvpForm select:focus {
+    border-color: var(--dusty-pink);
+}
+
+#rsvpForm button {
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    background: var(--dusty-pink);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#rsvpForm button:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+#rsvpMessage {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--dusty-pink);
+    font-weight: 500;
+}
+
+/* =================================
+   23. WEDDING WISHES
+================================= */
+
+.wishes-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.92);
+}
+
+.wishes-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+}
+
+.wishes-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 10px 0 20px;
+}
+
+.wishes-description {
+    max-width: 450px;
+    font-size: 13px;
+    line-height: 2;
+    color: var(--dark-pink);
+    margin-bottom: 30px;
+}
+
+.wishes-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px 25px;
+    background: var(--white);
+    border: 2px solid var(--rose-gold);
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(80, 30, 50, 0.15);
+}
+
+#wishesForm {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+#wishesForm label {
+    font-size: 13px;
+    color: var(--dark-pink);
+    margin: 12px 0 8px;
+}
+
+#wishesForm input,
+#wishesForm textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--rose-gold);
+    border-radius: 10px;
+    outline: none;
+    background: #fffafa;
+    color: var(--dark-pink);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+}
+
+#wishesForm textarea {
+    resize: vertical;
+}
+
+#wishesForm button {
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    background: var(--dusty-pink);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#wishesForm button:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+/* DAFTAR UCAPAN */
+
+#wishesList {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 30px;
+}
+
+.wish-item {
+    padding: 20px;
+    margin-bottom: 15px;
+    background: var(--white);
+    border-left: 4px solid var(--dusty-pink);
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(80, 30, 50, 0.1);
+}
+
+.wish-item h3 {
+    font-size: 14px;
+    color: var(--dusty-pink);
+    margin-bottom: 8px;
+}
+
+.wish-item p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--dark-pink);
+}
+
+/* =================================
+   24. FOOTER SECTION
+================================= */
+
+.footer-section {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(255, 245, 243, 0.95);
+}
+
+.footer-thanks {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: var(--dusty-pink);
+    text-transform: uppercase;
+}
+
+.footer-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    font-weight: normal;
+    color: var(--dark-pink);
+    margin: 15px 0;
+}
+
+.footer-date {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: var(--rose-gold);
+}
+
+.footer-message {
+    max-width: 420px;
+    font-size: 13px;
+    line-height: 2;
+    color: var(--dark-pink);
+    margin-top: 30px;
+}
+
+.footer-closing {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    color: var(--dusty-pink);
+    margin-top: 35px;
+}
+
+/* TOMBOL MUSIK */
+
+.music-button {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    z-index: 1000;
+    padding: 12px 20px;
+    border: 1px solid var(--rose-gold);
+    border-radius: 30px;
+    background: var(--dusty-pink);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+}
+
+.music-button:hover {
+    background: var(--dark-pink);
+}
+
+/* =================================
+   25. RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .cover-content h1 {
+        font-size: 45px;
+    }
+
+    .opening-section h1 {
+        font-size: 42px;
+    }
+
+    .couple-section h2,
+    .wishes-section h2 {
+        font-size: 45px;
+    }
+
+    .footer-section h2 {
+        font-size: 48px;
+    }
+
+    .couple-photo,
+    .gallery-item img,
+    .video-item video {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .countdown-box {
+        gap: 8px;
+    }
+
+    .countdown-box div {
+        padding: 12px;
+    }
+
+    .music-button {
+        bottom: 15px;
+        right: 15px;
+    }
+
+}
